@@ -1,2 +1,3 @@
 * [[Home]]
-  * [[トラブルシューティング]]
+  * [[Troubleshooting]]
+  * [[Usage]]
