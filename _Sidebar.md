@@ -1,5 +1,6 @@
 * [[Home]]
   * [[Troubleshooting]]
+    * [[train.pyを実行したら"ImportError: connot import name 'builder' from 'google.protobuf.internal' ~~"が吐かれる]]
   * [[Usage]]
     * [[環境構築とサンプルコード実行]]
     * [[TensorBoardで学習結果を確認（vscode編）]]
