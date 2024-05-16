@@ -2,4 +2,4 @@
   * [[Troubleshooting]]
   * [[Usage]]
     * [[環境構築とサンプルコード実行]]
-    * [[Tensorboardで学習結果を確認（vscode編）]]
+    * [[TensorBoardで学習結果を確認（vscode編）]]
